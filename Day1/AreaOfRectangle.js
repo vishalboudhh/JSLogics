@@ -7,8 +7,6 @@ const area = (l, w) => {
     }
         let area = l * w
         console.log("The area of a rectangle is ",area);
-
-    
 }
 
 area(2, 8)
